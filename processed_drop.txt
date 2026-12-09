@@ -1,7 +1,7 @@
-; Spamhaus DROP List 2026/12/07 - (c) 2026 The Spamhaus Project SLU
+; Spamhaus DROP List 2026/12/09 - (c) 2026 The Spamhaus Project SLU
 ; https://www.spamhaus.org/drop/drop.txt
-; Last-Modified: Mon, 07 Dec 2026 14:01:00 GMT
-; Expires: Mon, 07 Dec 2026 23:26:44 GMT
+; Last-Modified: Tue, 08 Dec 2026 15:33:50 GMT
+; Expires: Wed, 09 Dec 2026 01:56:44 GMT
 1.10.16.0/20
 1.19.0.0/16
 1.32.128.0/18
@@ -1068,7 +1068,6 @@
 190.168.192.0/18
 190.185.108.0/22
 190.196.253.0/24
-191.101.31.0/24
 192.5.56.0/24
 192.5.103.0/24
 192.34.90.0/24
