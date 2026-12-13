@@ -1,11 +1,11 @@
 # ================================================
 # IPv4 / IPv6 Processing Summary
 # ================================================
-# Timestamp:                 12-12-2026 14:55:39
-# Total IPv4 entries:        6498
-# Total IPv6 entries:        123
-# Unique IPv4 entries:       6498
-# Unique IPv6 entries:       123
+# Timestamp:                 13-12-2026 13:37:33
+# Total IPv4 entries:        6412
+# Total IPv6 entries:        126
+# Unique IPv4 entries:       6412
+# Unique IPv6 entries:       126
 # Duplicates removed (IPv4): 0
 # Duplicates removed (IPv6): 0
 # Total duplicates removed:  0
@@ -47,6 +47,7 @@
 2400:3200:baba::1
 2400:6180:0:d0::5f6e:4001
 2401:c080:1400:67bc:5400:4ff:fe4d:494b
+2405:3340:e000::77:77
 2409::1
 240c::6644
 240c::6666
@@ -135,3 +136,5 @@
 2a11::
 2a11:2646:1:2::4
 2a11:2646:1:2::5
+2a11:29c0:3e28:11::1
+2a11:29c0:3e28:12::1
