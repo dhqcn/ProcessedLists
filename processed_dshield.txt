@@ -7,7 +7,7 @@
 #     PGP Sign.: https://feeds.dshield.org/block.txt.asc
 #
 #   comments: systems@isc.sans.edu
-#    updated: 2026-12-30T23:00:54.216486
+#    updated: 2026-12-31T03:15:54.910707
 #   
 #    This list summarizes the top 20 attacking class C (/24) subnets
 #   over the last three days. The number of 'attacks' indicates the 
@@ -33,10 +33,10 @@
 216.180.246.0/24
 66.132.195.0/24
 205.210.31.0/24
+195.184.76.0/24
 147.185.132.0/24
 151.243.11.0/24
 193.163.125.0/24
-195.184.76.0/24
 193.47.62.0/24
 85.217.140.0/24
 147.185.133.0/24
@@ -44,5 +44,5 @@
 152.89.168.0/24
 45.148.10.0/24
 167.94.146.0/24
-65.49.1.0/24
+45.194.92.0/24
 195.178.110.0/24
